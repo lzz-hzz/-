@@ -1,0 +1,48 @@
+:root {
+  /* 背景 */
+  --bg-primary: #0a0a0a;
+  --bg-secondary: #141414;
+  --bg-elevated: #1e1e1e;
+
+  /* 文字 */
+  --text-primary: #f0ece2;
+  --text-secondary: #8a8578;
+  --text-accent: #d4af37;
+
+  /* 强调色 */
+  --accent-gold: #d4af37;
+  --accent-gold-dim: rgba(212, 175, 55, 0.15);
+  --accent-warm: #c4956a;
+
+  /* 唱片 */
+  --vinyl-black: #1a1a1a;
+  --vinyl-groove: #2a2a2a;
+  --vinyl-highlight: rgba(255, 255, 255, 0.03);
+
+  /* 毛玻璃 */
+  --glass-bg: rgba(20, 20, 20, 0.6);
+  --glass-border: rgba(255, 255, 255, 0.08);
+
+  /* 间距 */
+  --space-xs: 8px;
+  --space-sm: 16px;
+  --space-md: 24px;
+  --space-lg: 48px;
+  --space-xl: 80px;
+  --space-2xl: 120px;
+
+  /* 布局 */
+  --max-width: 1200px;
+  --vinyl-size-mobile: 260px;
+  --vinyl-size-desktop: 360px;
+
+  /* 字体 */
+  --font-display: 'Noto Serif SC', 'Source Han Serif SC', 'SimSun', serif;
+  --font-body: 'Noto Sans SC', 'Source Han Sans SC', 'Microsoft YaHei', sans-serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', 'Consolas', monospace;
+
+  /* 动画 */
+  --spin-duration: 2.5s;
+  --tonearm-duration: 0.8s;
+  --tonearm-easing: cubic-bezier(0.25, 1, 0.5, 1);
+}
